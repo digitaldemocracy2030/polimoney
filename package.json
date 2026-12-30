@@ -32,7 +32,6 @@
     "postcss": "^8.5.16",
     "postcss-preset-mantine": "^1.18.0",
     "postcss-simple-vars": "^7.0.1",
-    "puppeteer": "^24.7.2",
     "typescript": "^5"
   }
 }
